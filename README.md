@@ -1,13 +1,21 @@
 # 🍽️ Byte Restaurant Chatbot  
 **Elevate your dining experience with AI-powered hospitality.**  
 
-[![GitHub Stars](https://img.shields.io/github/stars/aliii-codes/Byte-Restaurant-Chatbot?style=for-the-badge)](https://github.com/aliii-codes/Byte-Restaurant-Chatbot/stargazers)
-[![GitHub Forks](https://img.shields.io/github/forks/aliii-codes/Byte-Restaurant-Chatbot?style=for-the-badge)](https://github.com/aliii-codes/Byte-Restaurant-Chatbot/network/members)
-[![GitHub Issues](https://img.shields.io/github/issues/aliii-codes/Byte-Restaurant-Chatbot?style=for-the-badge)](https://github.com/aliii-codes/Byte-Restaurant-Chatbot/issues)
-[![License](https://img.shields.io/github/license/aliii-codes/Byte-Restaurant-Chatbot?style=for-the-badge)](LICENSE)  
+[![GitHub Stars](https://img.shields.io/github/stars/OliverNyx/bytebite-restaurant-ai?style=for-the-badge)](https://github.com/OliverNyx/bytebite-restaurant-ai/stargazers)
+[![GitHub Forks](https://img.shields.io/github/forks/OliverNyx/bytebite-restaurant-ai?style=for-the-badge)](https://github.com/OliverNyx/bytebite-restaurant-ai/network/members)
+[![GitHub Issues](https://img.shields.io/github/issues/OliverNyx/bytebite-restaurant-ai?style=for-the-badge)](https://github.com/OliverNyx/bytebite-restaurant-ai/issues)
+[![License](https://img.shields.io/github/license/OliverNyx/bytebite-restaurant-ai?style=for-the-badge)](LICENSE)  
 ![Python](https://img.shields.io/badge/python-3.10+-blue?style=for-the-badge&logo=python)
 ![Flask](https://img.shields.io/badge/flask-2.3+-brightgreen?style=for-the-badge&logo=flask)
 ![Groq](https://img.shields.io/badge/groq-llama--3.3--70b-orange?style=for-the-badge)  
+
+---
+
+## Author
+
+**Nathan Choi (OliverNyx)**  
+- Email: [nathan.choi.dev75@gmail.com](mailto:nathan.choi.dev75@gmail.com)  
+- Portfolio: [https://olivernyx.vercel.app](https://olivernyx.vercel.app)  
 
 ---
 
@@ -50,7 +58,7 @@
 ## 🛠️ Installation  
 1. **Clone the repository**  
    ```bash
-   git clone https://github.com/aliii-codes/Byte-Restaurant-Chatbot.git
+   git clone https://github.com/OliverNyx/bytebite-restaurant-ai.git
    cd Byte-Restaurant-Chatbot
    ```
 
@@ -105,7 +113,7 @@ Byte-Restaurant-Chatbot/
 ---
 
 ## 🐞 Bug Reports & Feature Requests  
-[Open an issue](https://github.com/aliii-codes/Byte-Restaurant-Chatbot/issues/new/choose)  
+[Open an issue](https://github.com/OliverNyx/bytebite-restaurant-ai/issues/new/choose)  
 
 ---
 
